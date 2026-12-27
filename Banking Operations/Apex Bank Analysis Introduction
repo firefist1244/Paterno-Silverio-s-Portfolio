@@ -1,0 +1,50 @@
+# Apex Bank — Banking Analytics Dashboard (2019–2024)
+
+An interactive **Power BI** dashboard analyzing banking transactions, customer behavior, temporal trends, and fraud risk for **Apex Bank** from 2019 to 2024. The report consolidates **550,000 transactions** across **79,916 customers** (**$16.45B** in total transaction value and **₱29,907** average transaction amount) into four structured views designed for operational monitoring and risk mitigation.
+
+---
+
+## Dashboard Overview
+
+1. **Executive Summary** – High-level KPIs, transaction type distribution, yearly volume and amount trends, and transaction status breakdown.
+2. **Transaction Trends** – Monthly, daily, and hourly transaction patterns to identify seasonality and peak demand.
+3. **Customer Analysis** – Top customers by spend, leading merchant categories, preferred transaction channels, and account type performance.
+4. **Fraud and Risk Analysis** – Fraud metrics, monthly loss fluctuations, geographic distribution, high-risk merchant categories, and compromised card channels.
+
+---
+
+## Key Business Questions Answered
+
+### Executive Summary
+- What are the bank's headline KPIs (total customers, total transactions, total transaction amount, and average transaction amount)?
+- How are transactions distributed across payment types (e.g., UPI at 28%, IMPS at 14.01%, NEFT at 12.11%, POS at 10.96%)?
+- How have yearly transaction volumes and amounts evolved from 2019 to 2024?
+- What is the overall transaction reliability rate (92.04% success vs. 3.98% failed, 2% reversed, and 1.97% pending)?
+
+### Transaction Trends
+- Which months experience the highest and lowest transaction counts and values (e.g., January at 47.2K transactions; May at $1.43B vs. February at $1.29B)?
+- Which days of the week carry the heaviest traffic (peaking Friday–Saturday at ~78.8K vs. Thursday at ~78.3K)?
+- Which hours of the day (24-hour format) see peak activity (hour 21 leading at 866 transactions, followed by hours 6, 22, 8, and 10)?
+
+### Customer Analysis
+- Who are the top 10 highest-value customers by transaction amount (led by `CUST038846` at $10.2M)?
+- Which merchant categories generate the largest transaction totals (led by Retail at $2,004.9M, Food & Dining at $1,650.4M, and E-Commerce at $1,618.0M)?
+- Which channels drive customer usage (led by Mobile App at 37.89% and Web at 22%)?
+- How do account types compare in volume vs. average ticket size (Savings leads volume at 219.65K transactions, while NRI leads average amount at $30.63K)?
+
+### Fraud and Risk Analysis
+- What is the overall fraud footprint (4,873 fraud cases, 0.89% fraud rate, ₱582.06M total fraud amount, and 3.54% fraud amount rate)?
+- How does monthly fraud exposure fluctuate across the year (peaking in May at ₱64.95M and dipping in February at ₱31.75M)?
+- Which states record the highest fraud counts (led by Maharashtra at 885, Karnataka at 701, and Tamil Nadu at 633)?
+- Which merchant categories and card channels carry the most fraud (led by Retail at 594 and Debit at 1,532 / 65.16% vs. Credit at 819 / 34.84%)?
+
+---
+
+## Tools & Technologies
+- **Microsoft Power BI** (Data Modeling, DAX, Interactive Visuals)
+
+## Screenshots
+<!-- Add your dashboard screenshot links here -->
+- Executive Summary: `![Executive Summary](images/executive-summary.png)`
+- Transaction Trends: `![Transaction Trends](images/transaction-trends.png)`
+- Customer Analysis: `![Customer Analysis](images/customer-analysis.
