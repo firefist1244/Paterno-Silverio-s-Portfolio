@@ -1,0 +1,40 @@
+# Laptop Sales Breakdown Dashboard (Power BI)
+
+An interactive **Microsoft Power BI** dashboard analyzing laptop sales performance, hardware configurations, brand share, and revenue drivers. Across **1,273K customers** (as displayed on the KPI card) and **₱76.32M** in total revenue, the report combines KPI cards, data-table inspection, and visual breakdowns to help identify top-selling brands, form factors, storage configurations, and operating systems.
+
+---
+
+## Dashboard Overview
+
+- **KPI Summary Cards** – Displays Customer Count (`1.273K`), Total Revenue (`₱76.32M`), Brand with Most Sales (`Lenovo`), Laptop Type with Most Sales (`Notebook`), and Most Sold CPU (`Intel Core i5 7200U 2.5Ghz`).
+- **Revenue & Brand Breakdown** – Compares top 5 brands by revenue and unit share across the catalog.
+- **Hardware & OS Analytics** – Tracks sales counts by memory storage type, laptop form factor, and operating system.
+- **Report Structure** – Built on the `Laptop Sales` table (`Index`, `Brand`, `Laptop Type`, `Dimensions (inch)`, `Screen Resolution`, `CPU`, `Ram (GB)`, `Memory Storage`, and storage type fields) with a single `Dashboard` report page.
+
+---
+
+## Key Business Questions Answered
+
+### Revenue & Brand Performance
+- What are the headline revenue and customer figures (`₱76.32M` total revenue; `1.273K` customer count)?
+- Which brands generate the highest revenue (led by **Dell**, followed by **Lenovo**, **HP**, **Asus**, and **MSI**)?
+- How is unit sales share distributed across brands (**Lenovo** at `290` / `23%`, **Dell** at `287` / `23%`, **HP** at `266` / `21%`, **Asus** at `156` / `12%`, **Acer** at `103` / `8%`, **MSI** at `53` / `4%`, **Toshiba** at `47` / `4%`, and **Razer** at `7` / `1%`)?
+
+### Form Factors & Hardware Specs
+- Which laptop type leads sales volume (**Notebook** at `710`, followed by **Gaming** at `203`, **Ultrabook** at `191`, **2 in 1 Convertible** at `116`, and **Netbook** at `24`)?
+- Which CPU appears most frequently among top-sold configurations (**Intel Core i5 7200U 2.5Ghz**)?
+- How do storage architectures compare in sales count (led by **SSD**, followed by **HDD**, **SSD+HDD**, **Flash Storage**, and **Hybrid**)?
+
+### Operating System Demand
+- Which operating system dominates sales (**Windows 10**, far ahead of **No OS**, **Linux**, **Windows 7**, **Chrome OS**, **macOS**, **Mac OS X**, **Windows 10 S**, and **Android**)?
+
+---
+
+## Tools & Features Used
+- **Microsoft Power BI** (Data View, DAX / Measures, Interactive Visuals, KPI Cards)
+- **Dataset:** `Laptop Sales`
+
+## Screenshots
+<!-- Add your screenshot links here -->
+- Dashboard View: `![Laptop Sales Breakdown](images/laptop-sales-dashboard.png)`
+- Data Table View: `![Laptop Sales Data](images/laptop-sales-data.png)`
