@@ -1,0 +1,39 @@
+# Loan and Credit Risk Analytics Dashboard (2021–2025)
+
+An interactive **Microsoft Excel** dashboard built to evaluate loan performance, borrower profiles, and default risk from **2021 to 2025**. Across **7,455 unique loans** totaling **₱1,728.5M** (averaging **₱231,861.57** per loan with an average credit score of **673.31** and a **6.43%** default rate), the workbook combines Pivot Tables, KPI cards, and multi-dimensional slicers to support credit risk segmentation and portfolio monitoring.
+
+---
+
+## Dashboard Overview
+
+- **KPI Summary Cards** – Displays Unique Loans (`7,455`), Total Loan Amount (`₱1,728.5M`), Average Loan Amount (`₱231,861.57`), Average Credit Score (`673.31`), High Risk Accounts (`1,272`), and Default Rate (`6.43%`).
+- **Interactive Slicers** – Filter by **Year** (2021–2025), **Month** (Jan–Dec), **Credit Score Band**, **Age Group**, **Risk Classification**, **DTI Band**, and **Payment Status**.
+- **Workbook Structure** – Organized into `Working Data` (structured loan and repayment records), `Pivot Tables` (summary aggregations), and `Dashboard` (interactive report).
+
+---
+
+## Key Business Questions Answered
+
+### Portfolio & Application Trends
+- What are the headline portfolio metrics (`7,455` loans, `₱1,728.5M` total value, `₱231,861.57` average loan, `6.43%` default rate)?
+- How do monthly applications and loan disbursements fluctuate across the calendar year (e.g., applications peaking in May at `684` and dipping in February at `546`)?
+
+### Borrower & Loan Segmentation
+- How are borrowers distributed by employment status (led by **Employed** at `4,808`, **Self Employed** at `1,182`, **Retired** at `803`, **Unemployed** at `725`, and **Student** at `288`)?
+- Which loan purposes drive the highest counts (led by **Personal** at `1,824`, **Auto** at `1,281`, **Debt Consolidation** at `1,188`, and **Home Improvement** at `1,011`)?
+
+### Credit & Default Risk
+- What is the breakdown of active vs. closed vs. defaulted loans (**Active**: `5,837`, **Closed**: `1,139`, **Defaulted**: `479`)?
+- How does default risk vary across credit score bands (**Poor**: `18.78%`, **Fair**: `8.54%`, **Good**: `3.63%`, **Excellent**: `1.55%`)?
+- Which accounts show early delinquency signals (`Days_Past_Due`, `Payment_Status`, `Delinquency_Band`, `DTI_Band`, `Default_Flag`, and `Risk_Classification`)?
+
+---
+
+## Tools & Features Used
+- **Microsoft Excel** (Tables, Pivot Tables, Pivot Charts, Slicers, KPI Cards)
+- **Key Data Fields:** `Monthly_Debt`, `Monthly_Installment`, `DTI_Band`, `Days_Past_Due`, `Payment_Status`, `Delinquency_Band`, `Loan_Status`, `Default_Flag`, `Risk_Classification`.
+
+## Screenshots
+<!-- Add your screenshot links here -->
+- Dashboard View: `![Loan and Credit Risk Dashboard](images/loan-dashboard.png)`
+- Underlying Data: `![Working Data](images/working-data.png)`
