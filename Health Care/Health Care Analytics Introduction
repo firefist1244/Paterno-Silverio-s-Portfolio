@@ -1,0 +1,45 @@
+# Healthcare Analytics Dashboard (2019–2024)
+
+An interactive **Microsoft Excel** dashboard built to analyze patient demographics, medical conditions, billing performance, and hospital operations from **2019 to 2024**. Across **54,966 patients** and **₱1.40B** in total billing (averaging **₱25,544.31** per patient and a **15.50-day** average length of stay), the workbook uses Pivot Tables, dynamic KPI cards, and interactive slicers (**Year**, **Month**, and **Insurance Provider**) to support quick filtering and operational insights.
+
+---
+
+## Dashboard Overview
+
+- **KPI Summary Cards** – Displays Total Patients (`54,966`), Total Billing (`₱1.40B`), Average Billing (`₱25,544.31`), Average Age (`51.54`), Average Length of Stay (`15.50 days`), and Number of Emergency Cases (`18,102`).
+- **Interactive Slicers** – Filter all visuals dynamically by **Year** (2019–2024), **Month** (Jan–Dec), and **Insurance Provider** (Aetna, Blue Cross, Cigna, Medicare, UnitedHealthcare).
+- **Workbook Structure** – Organized into `Working Sheet` (cleaned/structured data), `Pivot Tables` (backend calculations), and `Dashboard` (interactive report).
+
+---
+
+## Key Business Questions Answered
+
+### Patient Demographics & Profile
+- What is the total patient volume and average patient age (`54,966` patients; average age `51.54`)?
+- How is the patient population split by gender (Male: `27,496` vs. Female: `27,470`)?
+- Which age groups represent the largest share of patients (led by **Senior Citizens** at `16,923`, compared to only `116` **Teenagers**)?
+- How are blood types distributed across the patient base (fairly even across all 8 types, ranging from `6,804` for O- to `6,896` for A+)?
+
+### Medical Conditions & Clinical Outcomes
+- Which medical conditions account for the most admissions (led by **Diabetes** at `9,216` and **Arthritis** at `9,218`, followed closely by **Hypertension** at `9,151`, **Obesity** at `9,146`, **Cancer** at `9,140`, and **Asthma** at `3,095`)?
+- How are test results distributed across patients (**Abnormal**: `18,437`, **Normal**: `18,331`, **Inconclusive**: `18,198`)?
+
+### Hospital Operations & Utilization
+- What is the breakdown of admission types across hospital operations (**Elective**: `18,473`, **Urgent**: `18,391`, **Emergency**: `18,102`)?
+- How long do patients stay on average (**15.50 days**)?
+
+### Financial & Insurance Performance
+- What is the total and average billing generated across all admissions (**₱1.40B** total; **₱25,544.31** average)?
+- How do patient counts, billing, and outcomes vary by **Year**, **Month**, and **Insurance Provider** (`Aetna`, `Blue Cross`, `Cigna`, `Medicare`, `UnitedHealthcare`)?
+
+---
+
+## Tools & Features Used
+- **Microsoft Excel** (Tables, Pivot Tables, Pivot Charts, Slicers, KPI Cards)
+- **Key Data Fields:** `Name`, `Age`, `Age Group`, `Gender`, `Blood Type`, `Medical Condition`, `Admission Month/Year`, `Date of Admission`, `Discharge Date`, `Admitted Days`, `Doctor`, `Hospital`, `Insurance Provider`, `Billing Amount`, `Room Number`, `Admission Type`, `Medication`, `Test Results`.
+
+## Screenshots
+<!-- Add your screenshot links here -->
+- Dashboard View: `![Healthcare Dashboard](images/dashboard.png)`
+- Underlying Data: `![Working Sheet](images/working-sheet.png)`
+```[cite: 6, 7]
